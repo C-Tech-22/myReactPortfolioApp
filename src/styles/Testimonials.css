@@ -1,0 +1,29 @@
+#testimonials .card {
+    transition: 0.4s;
+}
+
+#testimonials .card:hover {
+    transform: translateY(-10px);
+}
+
+#testimonials img {
+    object-fit: cover;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 5%;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-size: 60%;
+}
+
+#testimonials .badge {
+    font-size: .9rem;
+}
+
+#testimonials p {
+    line-height: 1.8;
+}

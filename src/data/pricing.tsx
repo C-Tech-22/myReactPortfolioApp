@@ -1,0 +1,55 @@
+const plans = [
+  {
+    id: 1,
+    name: "Starter",
+    price: "$199",
+    color: "secondary",
+    icon: "bi bi-box",
+    badge: "For Individuals",
+    button: "outline-secondary",
+    features: [
+      "5 Pages Website",
+      "Responsive Design",
+      "Basic SEO",
+      "Free SSL",
+      "1 Month Support",
+    ],
+  },
+  {
+    id: 2,
+    name: "Professional",
+    price: "$499",
+    color: "primary",
+    icon: "bi bi-stars",
+    badge: "Most Popular",
+    button: "primary",
+    popular: true,
+    features: [
+      "15 Pages Website",
+      "Admin Dashboard",
+      "Premium SEO",
+      "Free Domain",
+      "6 Months Support",
+      "Free Training",
+    ],
+  },
+  {
+    id: 3,
+    name: "Enterprise",
+    price: "$999",
+    color: "dark",
+    icon: "bi bi-building",
+    badge: "Business",
+    button: "dark",
+    features: [
+      "Unlimited Pages",
+      "Custom Web Application",
+      "API Integration",
+      "Payment Gateway",
+      "Priority Support",
+      "1 Year Maintenance",
+    ],
+  },
+];
+
+export default plans;
