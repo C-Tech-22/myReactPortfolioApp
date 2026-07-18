@@ -1,5 +1,5 @@
 import testimonials from "../data/testimonials";
-import "../styles/testimonials.css";
+import "../styles/Testimonials.css";
 function Testimonials() {
   return (
     <section id="testimonials" className="py-5 bg-light">
